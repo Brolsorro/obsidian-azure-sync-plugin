@@ -1,0 +1,10 @@
+{
+    "id": "azure-devops-integration",
+    "name": "Azure DevOps Integration", 
+    "version": "1.0.0",
+    "minAppVersion": "0.15.0",
+    "description": "Интеграция Azure DevOps с Obsidian - задачи и Kanban доски",
+    "author": "Azure DevOps Integration",
+    "authorUrl": "https://github.com/yourname/azure-devops-obsidian-plugin",
+    "isDesktopOnly": false
+}
